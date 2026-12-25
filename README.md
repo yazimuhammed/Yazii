@@ -178,15 +178,15 @@
             <div class="terminal" aria-label="Decorative Linux terminal">
               <div class="terminal-head"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="terminal-name">yazim@linux: ~</span></div>
               <div class="terminal-body">
-                <p class="terminal-line"><span class="prompt">yazim@linux:~$</span> <span class="command">whoami</span></p>
+                <p class="terminal-line"><span class="prompt">yazi@linux:~$</span> <span class="command">whoami</span></p>
                 <p class="terminal-line output">Muhammad Yazim</p>
-                <p class="terminal-line"><span class="prompt">yazim@linux:~$</span> <span class="command">cat role.txt</span></p>
+                <p class="terminal-line"><span class="prompt">yazi@linux:~$</span> <span class="command">cat role.txt</span></p>
                 <p class="terminal-line output">Linux &amp; AWS Infrastructure Engineer</p>
-                <p class="terminal-line"><span class="prompt">yazim@linux:~$</span> <span class="command">ls skills/</span></p>
+                <p class="terminal-line"><span class="prompt">yazi@linux:~$</span> <span class="command">ls skills/</span></p>
                 <p class="terminal-line output">linux/ aws/ ansible/ zabbix/ networking/</p>
-                <p class="terminal-line"><span class="prompt">yazim@linux:~$</span> <span class="command">cat certifications.txt</span></p>
+                <p class="terminal-line"><span class="prompt">yazi@linux:~$</span> <span class="command">cat certifications.txt</span></p>
                 <p class="terminal-line output">RHCSA · RHCE · AWS Partner Accreditations</p>
-                <p class="terminal-line"><span class="prompt">yazim@linux:~$</span> <span class="command">echo $MINDSET</span></p>
+                <p class="terminal-line"><span class="prompt">yazi@linux:~$</span> <span class="command">echo $MINDSET</span></p>
                 <p class="terminal-line output">Learn. Troubleshoot. Improve. <span class="cursor"></span></p>
               </div>
               <div class="terminal-foot"><span>SESSION: ACTIVE</span><span>UAE / +04:00</span></div>
