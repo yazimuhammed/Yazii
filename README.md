@@ -144,7 +144,7 @@
 <body>
   <header class="topbar">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home">YAZIM<b>.</b></a>
+      <a class="brand" href="#home">YAZI<b>.</b></a>
       <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
       <ul class="nav-links" id="navLinks">
         <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
