@@ -163,7 +163,7 @@
             <p class="eyebrow">Hello, I'm</p>
             <h1>Muhammad<br><span class="gradient-text">Yazim.</span></h1>
             <h2>Linux System Administrator<br>&amp; AWS Cloud Infrastructure Engineer</h2>
-            <p class="hero-copy">RHCSA and RHCE certified IT professional with 3+ years of experience across Linux server operations, AWS infrastructure, monitoring, troubleshooting and automation. Currently supporting Linux infrastructure and backup operations in Abu Dhabi, UAE.</p>
+            <p class="hero-copy">RHCSA and RHCE certified IT professional with 3+ years of experience across Linux server operations, AWS infrastructure, monitoring, troubleshooting and automation. Currently supporting Linux infrastructure and backup operations at Etihad Rail, Abu Dhabi, UAE.</p>
             <div class="actions">
               <a class="btn btn-primary" href="#contact">Get in touch <span>↗</span></a>
               <a class="btn btn-ghost" href="#experience">Explore my experience ↓</a>
