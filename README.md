@@ -48,7 +48,27 @@
     .nav-links a:hover{color:var(--cyan)}
     .nav-cta{padding:10px 16px;border:1px solid rgba(87,213,255,.55);border-radius:10px;color:var(--cyan)!important}
     .menu-btn{display:none;background:none;border:0;color:var(--text);font-size:27px;cursor:pointer}
-    .hero{min-height:100vh;display:flex;align-items:center;padding:140px 0 80px}
+    .hero {
+    position: relative;
+    isolation: isolate;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 140px 0 80px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8, 13, 24, 0.94) 0%,
+            rgba(8, 13, 24, 0.82) 45%,
+            rgba(8, 13, 24, 0.65) 100%
+        ),
+        url('./profile-background.webp');
+
+    background-size: cover;
+    background-position: center 32%;
+    background-repeat: no-repeat;
+}
     .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:center}
     .availability{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid rgba(115,226,173,.25);background:rgba(115,226,173,.06);border-radius:99px;color:#a4f0c9;font:12px "DM Mono",monospace;margin-bottom:26px}
     .pulse{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 0 5px rgba(115,226,173,.1)}
